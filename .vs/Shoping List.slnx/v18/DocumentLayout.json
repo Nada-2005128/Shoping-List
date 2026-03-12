@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\C#\\Shoping List\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32FA3212-BA5F-3783-98E8-7FCBB8486C42}|Shoping List\\Shoping List.csproj|c:\\users\\lenovo\\desktop\\c#\\shoping list\\shoping list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32FA3212-BA5F-3783-98E8-7FCBB8486C42}|Shoping List\\Shoping List.csproj|solutionrelative:shoping list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\C#\\Shoping List\\Shoping List\\Program.cs",
+              "RelativeDocumentMoniker": "Shoping List\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\C#\\Shoping List\\Shoping List\\Program.cs",
+              "RelativeToolTip": "Shoping List\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:43:00.389Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
